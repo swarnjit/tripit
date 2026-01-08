@@ -1,10 +1,19 @@
-# Welcome to React Router!
+# Welcome TripIt
 
-A modern, production-ready template for building full-stack React applications using React Router.
-
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+A React Router based and bootstrapped using Vite, application to learn Appwrite integration with React front end application. Application has a dashboard interface to manage trips. Backend is all Appwrite and so is Auth using Google Auth.
 
 ## Features
+
+- Google Auth based login
+- Ability to create Trips
+- Protected Routes
+
+## Requirements
+
+- You will need environment variables mocked in a sample env file.
+- Free account option is avaiable on Appwrite
+
+## Tech Stack Features
 
 - 🚀 Server-side rendering
 - ⚡️ Hot Module Replacement (HMR)
@@ -17,6 +26,8 @@ A modern, production-ready template for building full-stack React applications u
 ## Getting Started
 
 ### Installation
+
+I used `pnpm` but example scripts are using `npm` as it is more common package manager.
 
 Install the dependencies:
 
